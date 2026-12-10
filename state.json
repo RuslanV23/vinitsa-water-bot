@@ -1169,7 +1169,7 @@
       "date": "2026-12-10"
     },
     "https://vikvarna.com/bg/messages/breakdown/17987.html": {
-      "hash": "0ffadbb73c5bad6c237c4bccd75cf7a90c6aba194c08e2e0bd2e53c3f561a02f",
+      "hash": "b14431140e22a4c292268265e2f0493b204f01e10c9f8938f1fa6d7dc1e15bc8",
       "relevant": false,
       "date": "2026-12-10"
     },
@@ -1190,6 +1190,11 @@
     },
     "https://vikvarna.com/bg/messages/breakdown/17991.html": {
       "hash": "0659e954d9da8e945fa8f95f79aa8ce8715ebc573b2191b45cdc5800dd1b9d4c",
+      "relevant": false,
+      "date": "2026-12-10"
+    },
+    "https://vikvarna.com/bg/messages/breakdown/17992.html": {
+      "hash": "04311ba2719462752776b783a1818c8680c381b88be88eac4fc0a9323322f356",
       "relevant": false,
       "date": "2026-12-10"
     }
