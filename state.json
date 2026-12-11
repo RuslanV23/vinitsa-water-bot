@@ -1234,7 +1234,12 @@
       "date": "2026-12-11"
     },
     "https://vikvarna.com/bg/messages/breakdown/18000.html": {
-      "hash": "e394bacff67a4cedfca8bd4a39e510fee70361f797d130d169dd15b7d4d1f329",
+      "hash": "0aecdec597f9d7e858e998d191e2a2461efb7da57016f655eed3cfce8b83217e",
+      "relevant": false,
+      "date": "2026-12-11"
+    },
+    "https://vikvarna.com/bg/messages/breakdown/18001.html": {
+      "hash": "058345d3f5486f2caab0ea31272b89bc433941d1ed891aadefd804f5f64b8cb1",
       "relevant": false,
       "date": "2026-12-11"
     }
