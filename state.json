@@ -1279,12 +1279,17 @@
       "date": "2026-12-14"
     },
     "https://vikvarna.com/bg/messages/breakdown/18009.html": {
-      "hash": "93145debe18378d506180a55bb6fb1e509d38319da423e180a6644d72bad6acf",
+      "hash": "11ee87f4e68922b63f36034d004be03aa3d7d317546d8d95d742a2c0f5e48953",
       "relevant": false,
       "date": "2026-12-14"
     },
     "https://vikvarna.com/bg/messages/repair/18010.html": {
       "hash": "42397b3968a0925a461ffbfbad98e97e868b2472a8db9d9d2dec509bf8395322",
+      "relevant": false,
+      "date": "2026-12-14"
+    },
+    "https://vikvarna.com/bg/messages/breakdown/18012.html": {
+      "hash": "2605b545b74e613c755abfeb0150b8f12b29d7e8fb6390b7950c2bd8490fc199",
       "relevant": false,
       "date": "2026-12-14"
     }
