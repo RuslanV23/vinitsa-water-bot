@@ -1427,6 +1427,11 @@
       "hash": "74e128bbca4bbbe465ecb5bbc5a737595478347c7edf5c1a228c0beb833e0467",
       "relevant": true,
       "date": "2026-12-21"
+    },
+    "https://vikvarna.com/bg/messages/breakdown/18041.html": {
+      "hash": "de6a3ef953a005422737ec6ec0a147e828043810907faeddb4b3a99b876c060f",
+      "relevant": false,
+      "date": "2026-12-21"
     }
   }
 }
